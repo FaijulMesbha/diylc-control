@@ -1,0 +1,10 @@
+{
+  "name": "diylc-control",
+  "version": "0.2.1",
+  "description": "Control DIY Layout Creator directly: edit .diy project files semantically, batch-route traces/jumpers/links, verify netlist continuity/shorts and routing style, render PNG/PDF previews with DIYLC's headless exporter, and open the project in the GUI.",
+  "author": {
+    "name": "FaijulMesbha"
+  },
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}

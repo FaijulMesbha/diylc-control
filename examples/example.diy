@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<project>
+  <fileVersion>
+    <major>5</major>
+    <minor>12</minor>
+    <build>0</build>
+  </fileVersion>
+  <title>DIYLC Control example</title>
+  <author>example</author>
+  <width value="15" unit="cm" />
+  <height value="10" unit="cm" />
+  <gridSpacing value="0.1" unit="in" />
+  <dotSpacing>1</dotSpacing>
+  <components>
+    <diylc.boards.PerfBoard>
+      <id>dba569c3-2d3a-4cef-bd6e-90cbdeaaebe6</id>
+      <name>Board1</name>
+      <alpha>127</alpha>
+      <value />
+      <controlPoints>
+        <point x="0.2" y="0.2" />
+        <point x="3.4" y="2" />
+      </controlPoints>
+      <firstPoint x="0.2" y="0.2" />
+      <secondPoint x="3.4" y="2" />
+      <boardColor hex="f8ebb3" />
+      <borderColor hex="ada47d" />
+      <coordinateColor hex="b6b6b6" />
+      <xType>Numbers</xType>
+      <coordinateOrigin>Top_Left</coordinateOrigin>
+      <coordinateDisplay>One_Side</coordinateDisplay>
+      <yType>Letters</yType>
+      <length value="81.28" unit="mm" />
+      <width value="45.72" unit="mm" />
+      <mode>TwoPoints</mode>
+      <boardUndersideDisplay>NONE</boardUndersideDisplay>
+      <undersideOffset value="0.1" unit="in" />
+      <undersideTransparency>true</undersideTransparency>
+      <spacing value="0.1" unit="in" />
+      <padColor hex="da8a67" />
+    </diylc.boards.PerfBoard>
+    <diylc.electromechanical.PinHeader>
+      <id>9ad70ff9-61b7-4089-9ee6-2c1b3f9f4d24</id>
+      <name>J1</name>
+      <alpha>127</alpha>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="0.5" y="0.5" />
+        <point x="0.6" y="0.5" />
+        <point x="0.7" y="0.5" />
+        <point x="0.8" y="0.5" />
+      </controlPoints>
+      <rowCount>4</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in" />
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080" />
+      <shroudColor hex="595959" />
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>0515d613-3735-4080-bb2c-9f26a7ff4978</id>
+      <name>J2</name>
+      <alpha>127</alpha>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="2.5" y="1.2" />
+        <point x="2.5" y="1.3" />
+        <point x="2.5" y="1.4" />
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>3</columnCount>
+      <spacing value="0.1" unit="in" />
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080" />
+      <shroudColor hex="595959" />
+    </diylc.electromechanical.PinHeader>
+    <diylc.passive.Resistor>
+      <id>e2b11b36-cb7c-4935-a900-7e192331d1a0</id>
+      <name>R1</name>
+      <alpha>127</alpha>
+      <length value="10" unit="mm" />
+      <width value="0.125" unit="in" />
+      <points>
+        <point x="1" y="1.1" />
+        <point x="1.4" y="1.1" />
+        <point x="1.2" y="1.1" />
+      </points>
+      <bodyColor hex="82cffd" />
+      <borderColor hex="5b90b1" />
+      <labelColor hex="000000" />
+      <leadColor hex="cccccc" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <power>HALF</power>
+      <colorCode>_5_BAND</colorCode>
+      <shape>Standard</shape>
+    </diylc.passive.Resistor>
+    <diylc.passive.RadialCeramicDiskCapacitor>
+      <id>15c1eb08-d1c7-457c-9f28-83b72f37525a</id>
+      <name>C1</name>
+      <alpha>127</alpha>
+      <length value="0.25" unit="in" />
+      <width value="0.125" unit="in" />
+      <points>
+        <point x="2.2" y="1.2" />
+        <point x="2.2" y="1.3" />
+        <point x="2.2" y="1.25" />
+      </points>
+      <bodyColor hex="f0e68c" />
+      <borderColor hex="a8a162" />
+      <labelColor hex="000000" />
+      <leadColor hex="cccccc" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <pinSpacing value="0.1" unit="in" />
+      <voltage>_63V</voltage>
+    </diylc.passive.RadialCeramicDiskCapacitor>
+    <diylc.misc.Label>
+      <id>f2a495a7-f27c-4ab3-a58d-7daf0cfb5f3e</id>
+      <name>pin_J1_1</name>
+      <point x="0.5" y="0.5" />
+      <text>5V</text>
+      <font name="Dialog.plain" size="7" style="0" />
+      <color hex="ffffff" />
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>9e198718-34f9-451f-ba0b-ec963badf287</id>
+      <name>pin_J1_2</name>
+      <point x="0.6" y="0.5" />
+      <text>GND</text>
+      <font name="Dialog.plain" size="7" style="0" />
+      <color hex="ffffff" />
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>80b0a400-9677-468e-8101-ab662db9aadc</id>
+      <name>pin_J1_3</name>
+      <point x="0.7" y="0.5" />
+      <text>SIG</text>
+      <font name="Dialog.plain" size="7" style="0" />
+      <color hex="ffffff" />
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>aa62a4ea-f17c-41c8-8d94-99bcf0f66cb0</id>
+      <name>pin_J1_4</name>
+      <point x="0.8" y="0.5" />
+      <text>SPARE</text>
+      <font name="Dialog.plain" size="7" style="0" />
+      <color hex="ffffff" />
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>2b7279d3-605e-439d-aa2e-77435ae615dd</id>
+      <name>pin_J2_1</name>
+      <point x="2.5" y="1.2" />
+      <text>VCC</text>
+      <font name="Dialog.plain" size="7" style="0" />
+      <color hex="ffffff" />
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>a5964714-e3ac-41aa-9724-ba69afc127ab</id>
+      <name>pin_J2_2</name>
+      <point x="2.5" y="1.3" />
+      <text>GND</text>
+      <font name="Dialog.plain" size="7" style="0" />
+      <color hex="ffffff" />
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>c38197ff-448c-49a7-896f-abb313f8069e</id>
+      <name>pin_J2_3</name>
+      <point x="2.5" y="1.4" />
+      <text>OUT</text>
+      <font name="Dialog.plain" size="7" style="0" />
+      <color hex="ffffff" />
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.connectivity.CopperTrace>
+      <id>4c09971d-76f4-4623-92fb-56608459ba76</id>
+      <name>Trace1</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="0.5" y="0.5" />
+        <point x="0.5" y="0.8" />
+        <point x="0.5" y="0.65" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="ff2b00" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1" unit="mm" />
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>d80740ed-ba9e-4481-a9a8-55aaed9455b1</id>
+      <name>Trace2</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="0.5" y="0.8" />
+        <point x="2.5" y="0.8" />
+        <point x="1.5" y="0.8" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="ff2b00" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1" unit="mm" />
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>2a0df919-7018-4df9-8cda-f2c05084293c</id>
+      <name>Trace3</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="2.5" y="0.8" />
+        <point x="2.5" y="1.2" />
+        <point x="2.5" y="1" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="ff2b00" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1" unit="mm" />
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>496eb2c1-69fb-474a-81e4-a33e48be351a</id>
+      <name>Trace4</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="2.2" y="1.2" />
+        <point x="2.5" y="1.2" />
+        <point x="2.35" y="1.2" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="ff2b00" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1" unit="mm" />
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>437b44f7-5f47-44ba-8a4b-5df3e00ccb5c</id>
+      <name>Trace5</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="0.6" y="0.5" />
+        <point x="0.6" y="0.6" />
+        <point x="0.6" y="0.55" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="ff2b00" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1" unit="mm" />
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>dceeddb8-2ebe-4ec2-bb36-9757d1ee1b97</id>
+      <name>Trace6</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="0.6" y="1" />
+        <point x="0.6" y="1.3" />
+        <point x="0.6" y="1.15" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="ff2b00" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1" unit="mm" />
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>778b27fb-b50f-4651-8622-fdaf2562e583</id>
+      <name>Trace7</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="0.6" y="1.3" />
+        <point x="2.5" y="1.3" />
+        <point x="1.55" y="1.3" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="ff2b00" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1" unit="mm" />
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>69374b35-29cd-4713-a6eb-97fedf9baa73</id>
+      <name>Trace8</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="0.7" y="0.5" />
+        <point x="0.7" y="0.6" />
+        <point x="0.7" y="0.55" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="000000" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1" unit="mm" />
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>89288e0c-c9ea-41a3-83f5-9f7883a2f666</id>
+      <name>Trace9</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="0.7" y="1.1" />
+        <point x="1" y="1.1" />
+        <point x="0.85" y="1.1" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="000000" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1" unit="mm" />
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>a60d5c0d-49db-4fdd-9102-2c3d27e76226</id>
+      <name>Trace10</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="1.4" y="1.1" />
+        <point x="1.4" y="1.2" />
+        <point x="1.4" y="1.15" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="000000" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1" unit="mm" />
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>6b2e7b6d-d37a-4135-b746-c74ccb6d679f</id>
+      <name>Trace11</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="1.4" y="1.4" />
+        <point x="2.5" y="1.4" />
+        <point x="1.95" y="1.4" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="000000" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1" unit="mm" />
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.Jumper>
+      <id>6c1f01bd-ecf2-4211-8778-8fd4cb94e075</id>
+      <name>J3</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="0.6" y="0.6" />
+        <point x="0.6" y="1" />
+        <point x="0.6" y="0.8" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="0000ff" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOriantation>Directional</labelOriantation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <style>SOLID</style>
+    </diylc.connectivity.Jumper>
+    <diylc.connectivity.Jumper>
+      <id>0674b32c-8deb-4a9c-9b40-9e3fbb0c3b67</id>
+      <name>J4</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="0.7" y="0.6" />
+        <point x="0.7" y="1.1" />
+        <point x="0.7" y="0.85" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="0000ff" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOriantation>Directional</labelOriantation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <style>SOLID</style>
+    </diylc.connectivity.Jumper>
+    <diylc.connectivity.Jumper>
+      <id>87d4c95a-4146-4099-ba37-c1460ed5d51a</id>
+      <name>J5</name>
+      <alpha>127</alpha>
+      <points>
+        <point x="1.4" y="1.2" />
+        <point x="1.4" y="1.4" />
+        <point x="1.4" y="1.3" />
+      </points>
+      <bodyColor hex="ffffff" />
+      <borderColor hex="000000" />
+      <labelColor hex="000000" />
+      <leadColor hex="0000ff" />
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOriantation>Directional</labelOriantation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <style>SOLID</style>
+    </diylc.connectivity.Jumper>
+    <diylc.connectivity.HookupWire>
+      <id>59d02424-3923-48a5-8250-d9534558b660</id>
+      <name>W1</name>
+      <alpha>100</alpha>
+      <controlPoints2>
+        <point x="0.8" y="0.5" />
+        <point x="0.75" y="0.525" />
+        <point x="0.75" y="0.575" />
+        <point x="0.8" y="0.6" />
+      </controlPoints2>
+      <color hex="00ff00" />
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <gauge>_22</gauge>
+      <striped>false</striped>
+      <stripeColor hex="ffff00" />
+    </diylc.connectivity.HookupWire>
+  </components>
+  <groups />
+  <groupsEx />
+  <lockedLayers />
+  <lockedComponents />
+  <hiddenLayers />
+  <font name="Dialog.plain" size="14" style="0" />
+</project>
